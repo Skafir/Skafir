@@ -1,27 +1,17 @@
-### Hi everyone, I'm Skafir <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="25px">
-
-<h2> About Me 🎓 </h2>
-
-- 💻 I'm web developper/designer & Student at 42 Paris.
-- 👑 I'm the owner of Var FiveM
-- 🌐 I'm owner of Var Studio
-- 👯 I live in France.
-
-<h3> My projects ⚜️ </h3>
-
-- 🖇 Interface with React.
-- 🧘‍♂️ 42 School Project
-- 🛒 Var FiveM
-- 🌐 Web site.
-- ⚙ App with Expo.
-
-<h4> Stack 👨🏻‍💻 </h4>
-
-- JS
-- TypeScript
-- Lua 
-- C
-- C++
-- SQL
-- Node
-- (React, Angular, Vue, Nextjs)
+<p><img align="top" width="100%" src="assets/hero.svg" alt="Skafir. FiveM scripts, websites, mobile apps. 42 Paris."><a href="https://www.var-fivem.com"
+><img align="top" width="100%" src="assets/var-fivem.svg" alt="Var FiveM. 25+ scripts, 700+ sales. var-fivem.com"
+></a><a href="https://www.varstudio.fr"
+><img align="top" width="100%" src="assets/var-studio.svg" alt="Var Studio. Web agency in Paris. varstudio.fr"
+></a><a href="https://github.com/Skafir/push_swap-42"
+><img align="top" width="33.33%" src="assets/push_swap.svg" alt="push_swap: sorting with two stacks, in C"
+></a><a href="https://github.com/Skafir/so_long-42"
+><img align="top" width="33.33%" src="assets/so_long.svg" alt="so_long: a small 2D game, in C"
+></a><a href="https://github.com/Skafir/minitalk-42"
+><img align="top" width="33.33%" src="assets/minitalk.svg" alt="minitalk: messages sent bit by bit over UNIX signals, in C"></a
+><img align="top" width="100%" src="assets/stack.svg" alt="Lua, TypeScript, React, Next.js, Expo, Node.js, SQL, C, C++"><a href="https://discord.gg/var-fivem"
+><img align="top" width="33.33%" src="assets/discord.svg" alt="Var FiveM on Discord"
+></a><a href="https://www.youtube.com/@Var-FiveM"
+><img align="top" width="33.33%" src="assets/youtube.svg" alt="Var FiveM on YouTube"
+></a><a href="https://www.linkedin.com/company/var-studio"
+><img align="top" width="33.33%" src="assets/linkedin.svg" alt="Var Studio on LinkedIn"
+></a></p>
